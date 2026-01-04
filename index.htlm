@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Dream Closet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💜 My Dream Closet</h1>
+    <p class="subtitle">Pinterest-coded outfit planner</p>
+
+    <div class="card">
+      <h2>Add Clothing</h2>
+
+      <input id="name" placeholder="Item name (black top)">
+      
+      <select id="type">
+        <option value="top">Top</option>
+        <option value="bottom">Bottom</option>
+        <option value="shoes">Shoes</option>
+      </select>
+
+      <select id="color">
+        <option value="black">Black</option>
+        <option value="white">White</option>
+        <option value="gray">Gray</option>
+        <option value="brown">Brown</option>
+        <option value="blue">Blue</option>
+        <option value="pink">Pink</option>
+        <option value="purple">Purple</option>
+        <option value="green">Green</option>
+      </select>
+
+      <select id="vibe">
+        <option value="school">School</option>
+        <option value="going-out">Going Out</option>
+        <option value="both">Both</option>
+      </select>
+
+      <button onclick="addClothing()">Add to Closet ✨</button>
+    </div>
+
+    <div class="buttons">
+      <button class="school" onclick="generateOutfit('school')">🎒 School Fit</button>
+      <button class="going" onclick="generateOutfit('going-out')">✨ Going Out Fit</button>
+    </div>
+
+    <div class="card outfit">
+      <h2>Your Outfit</h2>
+      <p id="outfit">Pick a vibe ✨</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
